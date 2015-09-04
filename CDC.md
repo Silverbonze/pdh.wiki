@@ -1,0 +1,1 @@
+In french, CDC means 'Cahier des Charges'. Great, isn't it ?
